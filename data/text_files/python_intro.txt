@@ -1,0 +1,12 @@
+
+Python Programming Introduction
+
+Python is a high-level, interpreted, and object-oriented programming language created by Guido van Rossum in 1991. It is known for its simplicity, readability, and extensive standard library.
+
+Key Features:
+1. Easy to learn and use
+2. Interpreted language
+3. Dynamically typed
+4. Platform independent
+5. Large community support
+6. Rich ecosystem of libraries such as NumPy, Pandas, Matplotlib, and TensorFlow.

@@ -1,0 +1,49 @@
+
+Machine Learning Introduction
+
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computers to learn from data and improve their performance without being explicitly programmed.
+
+Basic Concepts of Machine Learning
+
+1. What is Machine Learning?
+Machine Learning uses algorithms to identify patterns in data and make predictions or decisions based on those patterns.
+
+2. Types of Machine Learning
+- Supervised Learning: Learns from labeled data. Examples include spam detection and house price prediction.
+- Unsupervised Learning: Finds hidden patterns in unlabeled data. Examples include customer segmentation and clustering.
+- Reinforcement Learning: An agent learns by interacting with an environment and receiving rewards or penalties.
+
+3. Dataset
+A dataset is a collection of data used to train and test machine learning models.
+
+4. Features
+Features are the input variables used by the model to make predictions.
+
+5. Labels
+Labels are the correct outputs or target values in supervised learning.
+
+6. Model Training
+Training is the process of allowing the algorithm to learn patterns from the training data.
+
+7. Model Evaluation
+The trained model is evaluated using metrics such as Accuracy, Precision, Recall, and F1-Score.
+
+8. Common Machine Learning Algorithms
+- Linear Regression
+- Logistic Regression
+- Decision Trees
+- Random Forest
+- Support Vector Machine (SVM)
+- K-Nearest Neighbors (KNN)
+- Naive Bayes
+
+9. Applications of Machine Learning
+- Recommendation Systems
+- Fraud Detection
+- Image Recognition
+- Speech Recognition
+- Medical Diagnosis
+- Self-driving Cars
+- Predictive Analytics
+
+Machine Learning is widely used in modern AI applications because it enables systems to continuously improve as more data becomes available.
